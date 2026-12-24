@@ -14,6 +14,7 @@ I'm a Class 12 commerce student in Noida. I build finance tools, and websites fo
 - [**Frontier**](https://github.com/abhigyanchaturvedi02/frontier) shows which part of a portfolio brings the risk. [Open](https://abhigyanchaturvedi02.github.io/frontier/)
 - [**LedgerLens**](https://github.com/abhigyanchaturvedi02/ledgerlens) turns a company's accounts into an analyst's questions, each traced to its line. [Open](https://abhigyanchaturvedi02.github.io/ledgerlens/)
 - [**Longrun**](https://github.com/abhigyanchaturvedi02/longrun) runs a lifetime of saving and spending through 2,000 markets. [Open](https://abhigyanchaturvedi02.github.io/longrun/)
+- [**NSE SMART Tracker**](https://github.com/abhigyanchaturvedi02/nse-smart-tracker) and [**SIP Planner**](https://github.com/abhigyanchaturvedi02/sip-planner) follow my simulated portfolio and plan monthly investments. Open the [tracker](https://nse-smart-tracker.vercel.app) or the [planner](https://sip-planner-pi.vercel.app)
 
 ## Products and tools
 
