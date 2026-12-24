@@ -10,6 +10,7 @@ I'm a Class 12 commerce student in Noida. I build finance tools, and websites fo
 
 ## Money and markets
 
+- [**Small Change**](https://github.com/abhigyanchaturvedi02/smallchange) is five tiny games. In one, you have to spend ₹1,00,000 crore. [Play](https://abhigyanchaturvedi02.github.io/smallchange/)
 - [**Billhook**](https://github.com/abhigyanchaturvedi02/billhook) makes a GST invoice your client can pay straight to your UPI. [Make one](https://abhigyanchaturvedi02.github.io/billhook/)
 - [**Intrinsic**](https://github.com/abhigyanchaturvedi02/intrinsic) reads a share price backwards, to show how much growth it already assumes. [Open](https://abhigyanchaturvedi02.github.io/intrinsic/)
 - [**Frontier**](https://github.com/abhigyanchaturvedi02/frontier) shows which part of a portfolio brings the risk. [Open](https://abhigyanchaturvedi02.github.io/frontier/)
@@ -25,10 +26,6 @@ I'm a Class 12 commerce student in Noida. I build finance tools, and websites fo
 - [**Plainsight**](https://github.com/abhigyanchaturvedi02/plainsight) is a Chrome extension that shows what's wrong with a page before it goes live. [Try it](https://abhigyanchaturvedi02.github.io/plainsight/)
 - [**Preflight**](https://github.com/abhigyanchaturvedi02/preflight) finds leaked keys and dead buttons with one command.
 - [**Patchbay**](https://github.com/abhigyanchaturvedi02/patchbay) turns messy text into something useful, one block at a time. [Open](https://abhigyanchaturvedi02.github.io/patchbay/)
-
-## Just for fun
-
-- [**Small Change**](https://github.com/abhigyanchaturvedi02/smallchange) is five tiny games. In one, you have to spend ₹1,00,000 crore. [Play](https://abhigyanchaturvedi02.github.io/smallchange/)
 
 ## What I use
 
