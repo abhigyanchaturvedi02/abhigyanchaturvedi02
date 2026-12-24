@@ -26,6 +26,10 @@ I'm a Class 12 commerce student in Noida. I build finance tools, and websites fo
 - [**Preflight**](https://github.com/abhigyanchaturvedi02/preflight) finds leaked keys and dead buttons with one command.
 - [**Patchbay**](https://github.com/abhigyanchaturvedi02/patchbay) turns messy text into something useful, one block at a time. [Open](https://abhigyanchaturvedi02.github.io/patchbay/)
 
+## Just for fun
+
+- [**Small Change**](https://github.com/abhigyanchaturvedi02/smallchange) is five tiny games. In one, you have to spend ₹1,00,000 crore. [Play](https://abhigyanchaturvedi02.github.io/smallchange/)
+
 ## What I use
 
 TypeScript, React and Node.js for most things. SQLite or MongoDB for data, Three.js for 3D, and Python for games and scripts.
