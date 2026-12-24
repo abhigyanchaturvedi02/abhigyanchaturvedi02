@@ -10,6 +10,7 @@ I'm a Class 12 commerce student in Noida. I build finance tools, and websites fo
 
 ## Money and markets
 
+- [**Billhook**](https://github.com/abhigyanchaturvedi02/billhook) makes a GST invoice your client can pay straight to your UPI. [Make one](https://abhigyanchaturvedi02.github.io/billhook/)
 - [**Intrinsic**](https://github.com/abhigyanchaturvedi02/intrinsic) reads a share price backwards, to show how much growth it already assumes. [Open](https://abhigyanchaturvedi02.github.io/intrinsic/)
 - [**Frontier**](https://github.com/abhigyanchaturvedi02/frontier) shows which part of a portfolio brings the risk. [Open](https://abhigyanchaturvedi02.github.io/frontier/)
 - [**LedgerLens**](https://github.com/abhigyanchaturvedi02/ledgerlens) turns a company's accounts into an analyst's questions, each traced to its line. [Open](https://abhigyanchaturvedi02.github.io/ledgerlens/)
@@ -18,10 +19,12 @@ I'm a Class 12 commerce student in Noida. I build finance tools, and websites fo
 
 ## Products and tools
 
+- [**Deskset**](https://github.com/abhigyanchaturvedi02/deskset) is fifteen office tools that never upload your files. [Open](https://abhigyanchaturvedi02.github.io/deskset/)
 - [**Quizdesk**](https://github.com/abhigyanchaturvedi02/quizdesk) runs a live buzzer quiz, with phones as the buzzers.
 - [**Signoff**](https://github.com/abhigyanchaturvedi02/signoff) gives freelancers and clients a shared record that neither can quietly edit.
 - [**Plainsight**](https://github.com/abhigyanchaturvedi02/plainsight) is a Chrome extension that shows what's wrong with a page before it goes live. [Try it](https://abhigyanchaturvedi02.github.io/plainsight/)
 - [**Preflight**](https://github.com/abhigyanchaturvedi02/preflight) finds leaked keys and dead buttons with one command.
+- [**Patchbay**](https://github.com/abhigyanchaturvedi02/patchbay) turns messy text into something useful, one block at a time. [Open](https://abhigyanchaturvedi02.github.io/patchbay/)
 
 ## What I use
 
